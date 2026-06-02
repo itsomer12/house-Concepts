@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Concepts | Specialty Coffee & Desserts</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="House Concepts - Premium specialty coffee and desserts in Lahore Cantt.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Cinematic Loader -->
+    <div id="loader">
+        <div class="loader-logo">HOUSE<br><span>CONCEPTS</span></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo">HOUSE <span>CONCEPTS</span></a>
+        
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Location</a></li>
+        </ul>
+        
+        <div class="nav-right">
+            <a href="#menu" class="nav-social">Order Now</a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg" id="hero-bg"></div>
+        <div class="hero-content reveal-up">
+            <h1>Awaken Your Senses.</h1>
+            <p>Experience the finest specialty coffee and artisanal desserts at Lahore's flagship destination.</p>
+            <div class="hero-ctas">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#contact" class="btn btn-secondary">Visit Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="section-header reveal-up">
+            <h2>The Collection</h2>
+            <p>Crafted with precision. Served with passion.</p>
+        </div>
+        
+        <div class="menu-filters reveal-up">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="coffee">Coffee</button>
+            <button class="filter-btn" data-filter="desserts">Desserts</button>
+            <button class="filter-btn" data-filter="snacks">Snacks</button>
+        </div>
+        
+        <div class="menu-grid" id="menu-grid">
+            <!-- Populated by JS -->
+        </div>
+        
+        <div id="show-more-container" class="reveal-up">
+            <button class="btn btn-secondary" id="show-more-btn">Show More</button>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="section-header reveal-up">
+            <h2>Social Proof</h2>
+        </div>
+        
+        <div class="rating-hero reveal-up">
+            <div class="rating-score">4.5</div>
+            <div>
+                <div class="rating-stars">★★★★<span class="half-star">★</span></div>
+                <div class="rating-text">Based on 613 Google Reviews</div>
+            </div>
+        </div>
+        
+        <div class="reviews-carousel reveal-up">
+            <div class="review-card">
+                <div class="rating-stars">★★★★★</div>
+                <p class="review-text">"An absolute flagship experience. The ambiance and the coffee quality are unmatched in Lahore."</p>
+                <div class="review-author">Hassan A.</div>
+            </div>
+            <div class="review-card">
+                <div class="rating-stars">★★★★★</div>
+                <p class="review-text">"Premium aesthetic and their cold brews are perfect. Love the cinematic vibe of the place!"</p>
+                <div class="review-author">Ayesha F.</div>
+            </div>
+            <div class="review-card">
+                <div class="rating-stars">★★★★☆</div>
+                <p class="review-text">"Great desserts, slightly crowded on weekends but worth the wait. The aesthetic is beautiful."</p>
+                <div class="review-author">Zain T.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="section-header reveal-up">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-container reveal-up">
+            <div class="accordion-item">
+                <button class="accordion-header">Do you deliver? <span class="accordion-icon"></span></button>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">Yes, you can order directly through our website via WhatsApp! Delivery is available within select areas.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-header">What are your timings? <span class="accordion-icon"></span></button>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">We are open daily from 8 AM to 2 AM. Check our Google Maps listing for exact holiday timings.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-header">Do you have parking? <span class="accordion-icon"></span></button>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">Yes, there is secure parking available directly at the CSD Shopping Complex.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="contact">
+        <div class="location-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3400.9160533602187!2d74.3792019!3d31.5264353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391905a5a1f2d24b%3A0x8e8334863cbb24c7!2sCSD%20Lahore%20Cantt!5e0!3m2!1sen!2s!4v1680000000000!5m2!1sen!2s" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <div class="location-info reveal-up">
+            <h2>Visit Us</h2>
+            <div class="info-group">
+                <p><strong>Address:</strong> CSD Shopping Complex, Aziz Bhatti Rd, Sarwar Colony, Lahore, 54000, Pakistan</p>
+                <p><strong>Phone:</strong> +92 300 8455221</p>
+                <p><strong>Price Range:</strong> Rs 1,000–2,000 per person</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">HOUSE <span>CONCEPTS</span></div>
+            <p>Premium Coffee & Desserts</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/housekoncepts" target="_blank">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 House Concepts. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Customize Order</h3>
+                <button class="modal-close" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="m-product-name">
+                <input type="hidden" id="m-product-price">
+                
+                <div class="product-preview">
+                    <h4 id="preview-name">Product Name</h4>
+                    <p id="preview-price">Rs 0</p>
+                </div>
+
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" id="m-name" class="form-control" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input type="tel" id="m-phone" class="form-control" placeholder="03XXXXXXXXX" required>
+                </div>
+                <div class="form-group">
+                    <label>Exact Delivery Location</label>
+                    <input type="text" id="m-address" class="form-control" placeholder="House 1, Street 2..." required>
+                </div>
+                <div class="form-group">
+                    <label>Flavor (Optional)</label>
+                    <select id="m-flavor" class="form-control">
+                        <option value="None">None</option>
+                        <option value="Vanilla">Vanilla</option>
+                        <option value="Hazelnut">Hazelnut</option>
+                        <option value="Caramel">Caramel</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Sugar Level</label>
+                    <select id="m-sugar" class="form-control">
+                        <option value="Regular">Regular</option>
+                        <option value="Medium">Medium</option>
+                        <option value="No Sugar">No Sugar</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Quantity</label>
+                    <div class="stepper">
+                        <button class="stepper-btn" id="qty-minus">−</button>
+                        <div class="stepper-value" id="qty">1</div>
+                        <button class="stepper-btn" id="qty-plus">+</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Additional Notes</label>
+                    <textarea id="m-notes" class="form-control" rows="2" placeholder="Any special instructions?"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-whatsapp" id="submit-order">
+                    Order via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923008455221" target="_blank" class="floating-wa">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c-.003 1.396.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+        </svg>
+    </a>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
